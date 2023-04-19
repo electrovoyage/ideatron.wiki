@@ -1,0 +1,1 @@
+Ideatron is the main window of, well, Ideatron. It generates game ideas and reads values from Ideamaker.
