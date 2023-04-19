@@ -1,0 +1,1 @@
+Welcome to the Ideatron wiki! This is the home page. Please select an option from the menu on the right to jump to a page.
