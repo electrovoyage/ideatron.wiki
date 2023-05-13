@@ -1,6 +1,6 @@
 IdeaMaker is a list modification program, opened as a secondary window for Ideatron. The window lets you save, load and open lists. All changes are applied immediately after saving to a list.
 
-![image](https://user-images.githubusercontent.com/75689188/233144622-eefc91bb-414f-4dd7-9f0d-f8ff5f69100a.png)
+![image](https://github.com/TPEcool/ideatron/assets/75689188/9d4cba16-4253-4d3c-8908-81ba37bc3851)
 
 The IdeaMaker application window
 # The `.idea` file format
